@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adytelle Works · Coming soon</title>
+<meta name="description" content="Adytelle Works. Our site is in development and coming soon.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:20px;color:#12281d;font:400 16px/1.55 Nunito,system-ui,sans-serif;background:radial-gradient(#1f6b4718 1px,transparent 1px) 0 0/22px 22px,linear-gradient(160deg,#eaf6ee,#fbfdfb 55%,#e3f1e6)}
+header,main,footer{width:100%;max-width:920px;margin-inline:auto}
+header,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700}
+header{color:#14532d;font-size:18px}
+footer{font-size:13px;font-weight:400;color:#4d6b59;border-top:1px solid #cfe3d5;padding-top:14px}
+main{margin-block:auto;padding-block:36px;animation:up .7s ease both}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:5px 14px;border-radius:99px;background:#d8efdf;color:#14532d;font-weight:700;font-size:13px}
+.tag i{width:8px;height:8px;border-radius:50%;background:#1f8a52;animation:pulse 1.6s ease-in-out infinite}
+h1{font-size:clamp(40px,8vw,76px);font-weight:800;line-height:1.05;letter-spacing:-1px;color:#14532d;margin:16px 0 12px}
+.lead{font-size:18px;max-width:520px;color:#3c5a49}
+.bar{height:8px;max-width:360px;margin-top:22px;border-radius:9px;background:#d8efdf;overflow:hidden}
+.bar b{display:block;height:100%;width:35%;border-radius:9px;background:linear-gradient(90deg,#1f8a52,#7cc596);animation:slide 2.4s ease-in-out infinite alternate}
+ul{list-style:none;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:32px}
+li{background:#fffc;border:1px solid #cfe3d5;border-radius:20px;padding:18px}
+li b{display:block;font-size:18px;color:#14532d}li span{color:#4d6b59;font-size:15px}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes slide{to{transform:translateX(185%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head>
+<body>
+<header><span>Adytelle Works</span></header>
+<main>
+<span class="tag"><i></i>In development</span>
+<h1>Something good<br>is growing.</h1>
+<p class="lead">The Adytelle Works website is being built with care. It’s coming soon.</p>
+<div class="bar" aria-hidden="true"><b></b></div>
+<ul>
+<li><b>About us</b><span>Who we are and what we care about. Coming soon.</span></li>
+<li><b>Our work</b><span>A place for the things we make. Coming soon.</span></li>
+<li><b>Updates</b><span>News from Adytelle Works. Coming soon.</span></li>
+</ul>
+</main>
+<footer><span>© 2026 Adytelle Works</span><span>Site in development</span></footer>
+</body></html>
